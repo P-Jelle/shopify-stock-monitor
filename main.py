@@ -6,6 +6,7 @@ WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK")
 STORE_BASE = "https://www.byparra.com"
 VARIANT_IDS = [
     55837179281757,
+    51763615433053
 ]
 USER_AGENT = "Mozilla/5.0 (compatible; stock-checker/1.0)"
 USE_JSON_CHECK_ONLY = False
